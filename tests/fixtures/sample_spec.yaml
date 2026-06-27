@@ -1,0 +1,27 @@
+openapi: 3.0.0
+info:
+  title: Sample API
+  version: 1.0.0
+paths:
+  /api/v1/users/{id}:
+    get:
+      summary: Get user by ID
+  /api/v1/users/{id}/posts/{postId}:
+    get:
+      summary: Get user's post
+  /api/v1/orders/{orderId}:
+    get:
+      summary: Get order by ID
+  /api/v1/users/{id}/profile:
+    post:
+      summary: Update user profile
+  /api/v1/search:
+    get:
+      summary: Search
+      parameters:
+        - name: q
+          in: query
+        - name: user_id
+          in: query
+        - name: limit
+          in: query
